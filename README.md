@@ -1,13 +1,142 @@
-# React + Vite
+# CryptoJobs - 加密货币招聘平台
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+专业的加密货币和区块链行业招聘平台，连接Web3人才与机会，专注于区块链和加密货币行业的人才招聘。
 
-Currently, two official plugins are available:
+## 功能特性
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- 🚀 **职位招聘**: 区块链和加密货币行业职位，智能合约、DeFi、NFT等专业岗位
+- 📰 **行业新闻**: 最新的Web3和区块链资讯，定期更新
+- 🔍 **智能匹配**: 基于技能和经验的职位推荐系统
+- 🎨 **专业界面**: 专注于职位展示和求职体验的现代化设计
+- 📱 **响应式设计**: 完美适配桌面端和移动端设备
 
-## Expanding the ESLint configuration
+## 项目结构
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# crypto-view
+```
+src/
+├── components/          # React 组件
+│   ├── Header.jsx      # 应用头部组件
+│   ├── Header.css      # 头部样式
+│   ├── JobList.jsx     # 招聘列表组件
+│   ├── JobCard.jsx     # 单个职位卡片组件
+│   ├── NewsList.jsx    # 新闻列表组件
+│   └── NewsCard.jsx    # 单个新闻卡片组件
+├── services/           # API 服务
+│   ├── jobApi.js       # 招聘数据 API (Mock数据)
+│   └── newsApi.js      # 新闻数据 API
+├── utils/              # 工具函数
+│   └── formatters.js   # 数据格式化工具
+├── App.jsx             # 主应用组件
+├── App.css             # 应用样式
+├── main.jsx            # 应用入口
+└── index.css           # 全局样式
+```
+
+## 技术栈
+
+- **前端框架**: React 18
+- **构建工具**: Vite
+- **样式**: CSS3 (原生CSS，支持CSS变量，Web3设计风格)
+- **数据源**: Mock招聘数据和新闻数据
+- **开发工具**: ESLint
+- **设计风格**: 现代化Web3 UI
+
+## 快速开始
+
+### 安装依赖
+```bash
+npm install
+```
+
+### 启动开发服务器
+```bash
+npm run dev
+```
+
+### 构建生产版本
+```bash
+npm run build
+```
+
+### 预览生产版本
+```bash
+npm run preview
+```
+
+## API 说明
+
+### 招聘数据API
+- **当前状态**: Mock数据
+- **计划**: 集成后端招聘数据库
+- **功能**: 职位搜索、筛选、申请
+- **数据**: 公司信息、薪资、技能要求
+
+
+
+### 新闻API
+- 当前使用Mock数据
+- 计划集成Web3新闻源
+- 支持关键词搜索和分类筛选
+
+## 组件说明
+
+### Header 组件
+- Web3风格导航栏
+- 三个主要Tab：市场、招聘、新闻
+- 响应式设计和动画效果
+
+### JobList & JobCard 组件
+- 招聘职位列表展示
+- 搜索和筛选功能
+- 薪资、技能标签显示
+- 一键申请功能
+
+
+
+### NewsList & NewsCard 组件
+- Web3新闻列表展示
+- 图片懒加载
+- 外链跳转
+
+## 样式特性
+
+- **Web3风格**: 未来感十足的渐变和霓虹效果
+- **玻璃拟态**: 现代化的毛玻璃背景效果
+- 使用 CSS 变量管理主题色彩
+- 渐变背景和阴影效果
+- 平滑的过渡动画
+- 响应式网格布局
+- 自定义滚动条样式
+- **年轻化**: 符合Web3用户审美的现代界面
+
+## 浏览器支持
+
+- Chrome (推荐)
+- Firefox
+- Safari
+- Edge
+
+## 开发计划
+
+- [ ] 后端招聘数据库集成
+- [ ] 用户注册和简历上传
+- [ ] 公司招聘后台管理
+- [ ] 智能职位推荐
+- [ ] 薪资数据分析
+- [ ] 移动端优化
+- [ ] Web3钱包登录
+- [ ] 添加搜索功能
+- [ ] 添加收藏功能
+- [ ] 视频面试集成
+
+## 目标用户
+
+- Web3开发者和工程师
+- 区块链项目团队
+- 加密货币公司HR
+- DeFi和NFT从业者
+- 寻求Web3机会的传统开发者
+
+## 许可证
+
+MIT License
